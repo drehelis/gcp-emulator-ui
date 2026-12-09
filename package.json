@@ -20,7 +20,7 @@
     "@headlessui/vue": "^1.7.22",
     "@heroicons/vue": "^2.1.5",
     "@tailwindcss/postcss": "^4.3.5",
-    "@tanstack/vue-query": "^5.108.5",
+    "@tanstack/vue-query": "^5.108.6",
     "@vueuse/core": "^15.1.0",
     "@vueuse/head": "^2.0.0",
     "@vueuse/integrations": "^15.1.0",
