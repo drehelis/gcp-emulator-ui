@@ -20,13 +20,13 @@
     "@headlessui/vue": "^1.7.22",
     "@heroicons/vue": "^2.1.5",
     "@tailwindcss/postcss": "^4.3.5",
-    "@tanstack/vue-query": "^5.108.5",
+    "@tanstack/vue-query": "^5.108.6",
     "@vueuse/core": "^15.1.0",
     "@vueuse/head": "^2.0.0",
     "@vueuse/integrations": "^15.1.0",
     "apexcharts": "^8.10.0",
     "axios": "^1.22.0",
-    "chart.js": "^4.6.2",
+    "chart.js": "^4.6.3",
     "chartjs-adapter-date-fns": "^3.0.0",
     "date-fns": "^4.4.0",
     "dexie": "^4.4.7",
@@ -86,7 +86,7 @@
     "vite-plugin-windicss": "^1.9.3",
     "vitest": "^5.1.2",
     "vue-eslint-parser": "^10.5.1",
-    "vue-tsc": "^3.4.0",
+    "vue-tsc": "^3.4.1",
     "workbox-build": "^7.4.1"
   }
 }
